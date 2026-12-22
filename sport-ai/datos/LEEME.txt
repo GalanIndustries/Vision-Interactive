@@ -1,0 +1,40 @@
+SPORT AI   /   DATOS DEL APRENDIZAJE
+
+PROCEDENCIA
+El programa original genera ejemplos al entrenar y escribe los parámetros finales. Los archivos de esta carpeta son una reproducción instrumentada de ese proceso. No son capturas de jugadores reales. Las filas se guardaron en el orden del generador. Los observadores no consumen números aleatorios. El entrenamiento sin instrumentación y el instrumentado produjeron las mismas dos cabeceras de referencia.
+
+PREDICTOR DE LLEGADA
+llegada_entrenamiento.csv   18.658 filas de ajuste.
+llegada_evaluacion.csv      28.193 filas reservadas.
+llegada_parametros_float64.csv   Valor del sesgo de salida en el término 0 y siete coeficientes de salida en los términos 1 a 7, antes de cuantizar.
+
+La coordenada y, en píxeles lógicos, crece hacia abajo. vy es la velocidad vertical por paso. La proyección relativa es altura_inicial − 55 + vy × pasos. llegada_fisica es el resultado de avanzar la pelota paso a paso con rebotes. llegada_avr procede de la función C del firmware compilada en el equipo de pruebas.
+
+El ajuste usa alturas relativas pares entre 0 y 96, velocidades de −3 a 3 y pasos de 1 a 68, salvo las sumas altura relativa + velocidad + pasos divisibles entre cinco. El resto, incluido el paso cero, forma la evaluación. Las ternas se separan, aunque muchas se proyectan al mismo valor. Solo cuatro valores proyectados de evaluación quedaron fuera del ajuste. Los términos de salida se multiplican por 16 y se redondean al entero más cercano, con mitades alejadas de cero. Los siete sesgos de la primera capa están fijados a mano.
+
+RED DE ACCIONES
+acciones_entrenamiento.csv    280.000 filas con etiqueta del evaluador y tasa de aprendizaje.
+acciones_evaluacion.csv        12.000 filas generadas con otra semilla. salida_avr es la respuesta de la función C cuantizada en el equipo de pruebas. coincide vale 1 si coincide con la etiqueta.
+acciones_parametros_float64.csv   29 estados de los 83 parámetros de la red. El estado 0 es la inicialización. Hay una copia cada 10.000 actualizaciones hasta 280.000. Los parámetros se guardan con 17 dígitos significativos para poder recuperar los valores de doble precisión.
+acciones_progreso.csv   28 bloques consecutivos. Se cuentan aciertos y se promedia la entropía cruzada con logaritmo natural antes de la actualización de cada ejemplo. Estas medidas corresponden al entrenamiento en doble precisión.
+
+Se usa xorshift32 con semilla inicial 0x91C70714. Se consumen primero 72 extracciones para inicializar las matrices. La semilla de evaluación es 0xAB61A29B. Se procesan 280.000 ejemplos con posibles repeticiones. Se contaron 251.531 estados distintos y 251.483 vectores de entrada distintos. En evaluación, 1.229 vectores ya aparecían en el entrenamiento. Entre las 10.771 entradas restantes se acertaron 10.155 etiquetas. Este porcentaje mide la coincidencia con el evaluador.
+
+Campos de entrada
+• llegada es la coordenada vertical prevista.
+• paleta_ia es el centro de la paleta del rival controlado por el AVR.
+• media_humano representa la posición reciente del jugador. En entrenamiento se muestrea. En el juego se actualiza con un filtro entero.
+• pasos es el tiempo restante en pasos de física. Un cero corresponde a la maniobra de regreso al centro.
+• rapidez_ia es 2 o 3 píxeles por paso. vy es la velocidad vertical de la pelota.
+• x0 a x5 son los seis valores que recibe la red cuantizada. La red en entrenamiento los divide por 64.
+• etiqueta y salida_avr se expresan como −1 para subir, 0 para esperar y 1 para bajar. El evaluador interno emplea índices 0, 1 y 2. La exportación resta 1 para igualar los códigos del juego.
+
+DEL ENTRENAMIENTO AL AVR
+Las matrices W1 y W2 se organizan por neurona de destino en filas y por entrada en columnas. b1 y b2 son vectores de sesgos. La columna de un sesgo queda vacía.
+Para cada capa, s = 120 / máximo absoluto de sus pesos en doble precisión.
+En esta reproducción s1 ≈ 14,592665177635135 y s2 ≈ 23,506485635844665.
+W1 entero = redondear(s1 × W1). W2 entero = redondear(s2 × W2).
+b1 entero = redondear(s1 × 64 × b1).
+D es la menor potencia de dos que deja el límite superior de la activación entera a lo sumo en 127. El límite por fila es |b1 entero| + 64 × suma de |W1 entero|. Aquí D = 128.
+b2 entero = redondear(s1 × s2 × 64 × b2 / D).
+El redondeo usa lround. Los pesos ocupan 72 bytes y los sesgos 22 bytes en la red de acciones. En el predictor hay 8 coeficientes aprendidos y 14 fijos o implícitos. El CSV de parámetros incluye 105 filas en total, 91 ajustadas y 14 fijas o implícitas. No todas esas filas requieren almacenamiento separado.

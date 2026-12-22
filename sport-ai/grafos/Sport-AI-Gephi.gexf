@@ -1,0 +1,720 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http://www.gexf.net/1.2draft/viz" version="1.2">
+  <graph mode="static" defaultedgetype="directed">
+    <attributes class="node">
+      <attribute id="network" title="Red" type="string" />
+      <attribute id="layer" title="Capa" type="string" />
+      <attribute id="bias" title="Sesgo" type="integer" />
+    </attributes>
+    <attributes class="edge">
+      <attribute id="signed" title="Peso con signo" type="integer" />
+    </attributes>
+    <nodes>
+      <node id="Intercepción-0-0" label="Trayectoria sin paredes">
+        <attvalues>
+          <attvalue for="network" value="Intercepción" />
+          <attvalue for="layer" value="Entrada" />
+        </attvalues>
+        <viz:position x="0" y="0" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="95" g="155" b="215" a="1.0" />
+      </node>
+      <node id="Intercepción-1-0" label="H1">
+        <attvalues>
+          <attvalue for="network" value="Intercepción" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="256" />
+        </attvalues>
+        <viz:position x="340" y="216" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Intercepción-1-1" label="H2">
+        <attvalues>
+          <attvalue for="network" value="Intercepción" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="192" />
+        </attvalues>
+        <viz:position x="340" y="144" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Intercepción-1-2" label="H3">
+        <attvalues>
+          <attvalue for="network" value="Intercepción" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="96" />
+        </attvalues>
+        <viz:position x="340" y="72" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Intercepción-1-3" label="H4">
+        <attvalues>
+          <attvalue for="network" value="Intercepción" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="0" />
+        </attvalues>
+        <viz:position x="340" y="0" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Intercepción-1-4" label="H5">
+        <attvalues>
+          <attvalue for="network" value="Intercepción" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="-96" />
+        </attvalues>
+        <viz:position x="340" y="-72" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Intercepción-1-5" label="H6">
+        <attvalues>
+          <attvalue for="network" value="Intercepción" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="-192" />
+        </attvalues>
+        <viz:position x="340" y="-144" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Intercepción-1-6" label="H7">
+        <attvalues>
+          <attvalue for="network" value="Intercepción" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="-288" />
+        </attvalues>
+        <viz:position x="340" y="-216" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Intercepción-2-0" label="Altura prevista">
+        <attvalues>
+          <attvalue for="network" value="Intercepción" />
+          <attvalue for="layer" value="Salida" />
+          <attvalue for="bias" value="1024" />
+        </attvalues>
+        <viz:position x="680" y="0" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="157" g="123" b="221" a="1.0" />
+      </node>
+      <node id="Acciones-0-0" label="Distancia a paleta">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Entrada" />
+        </attvalues>
+        <viz:position x="1020" y="180" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="95" g="155" b="215" a="1.0" />
+      </node>
+      <node id="Acciones-0-1" label="Altura prevista">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Entrada" />
+        </attvalues>
+        <viz:position x="1020" y="108" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="95" g="155" b="215" a="1.0" />
+      </node>
+      <node id="Acciones-0-2" label="Posición del jugador">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Entrada" />
+        </attvalues>
+        <viz:position x="1020" y="36" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="95" g="155" b="215" a="1.0" />
+      </node>
+      <node id="Acciones-0-3" label="Tiempo restante">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Entrada" />
+        </attvalues>
+        <viz:position x="1020" y="-36" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="95" g="155" b="215" a="1.0" />
+      </node>
+      <node id="Acciones-0-4" label="Velocidad vertical">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Entrada" />
+        </attvalues>
+        <viz:position x="1020" y="-108" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="95" g="155" b="215" a="1.0" />
+      </node>
+      <node id="Acciones-0-5" label="Rapidez de la IA">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Entrada" />
+        </attvalues>
+        <viz:position x="1020" y="-180" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="95" g="155" b="215" a="1.0" />
+      </node>
+      <node id="Acciones-1-0" label="H1">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="2544" />
+        </attvalues>
+        <viz:position x="1360" y="252" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Acciones-1-1" label="H2">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="2075" />
+        </attvalues>
+        <viz:position x="1360" y="180" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Acciones-1-2" label="H3">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="1651" />
+        </attvalues>
+        <viz:position x="1360" y="108" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Acciones-1-3" label="H4">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="2634" />
+        </attvalues>
+        <viz:position x="1360" y="36" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Acciones-1-4" label="H5">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="2785" />
+        </attvalues>
+        <viz:position x="1360" y="-36" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Acciones-1-5" label="H6">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="1038" />
+        </attvalues>
+        <viz:position x="1360" y="-108" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Acciones-1-6" label="H7">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="-219" />
+        </attvalues>
+        <viz:position x="1360" y="-180" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Acciones-1-7" label="H8">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Oculta" />
+          <attvalue for="bias" value="558" />
+        </attvalues>
+        <viz:position x="1360" y="-252" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="46" g="168" b="148" a="1.0" />
+      </node>
+      <node id="Acciones-2-0" label="Subir">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Salida" />
+          <attvalue for="bias" value="279" />
+        </attvalues>
+        <viz:position x="1700" y="72" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="157" g="123" b="221" a="1.0" />
+      </node>
+      <node id="Acciones-2-1" label="Esperar">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Salida" />
+          <attvalue for="bias" value="-292" />
+        </attvalues>
+        <viz:position x="1700" y="0" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="157" g="123" b="221" a="1.0" />
+      </node>
+      <node id="Acciones-2-2" label="Bajar">
+        <attvalues>
+          <attvalue for="network" value="Acciones" />
+          <attvalue for="layer" value="Salida" />
+          <attvalue for="bias" value="13" />
+        </attvalues>
+        <viz:position x="1700" y="-72" z="0" />
+        <viz:size value="16.0" />
+        <viz:color r="157" g="123" b="221" a="1.0" />
+      </node>
+    </nodes>
+    <edges>
+      <edge id="0" source="Intercepción-0-0" target="Intercepción-1-0" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="1" source="Intercepción-0-0" target="Intercepción-1-1" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="2" source="Intercepción-0-0" target="Intercepción-1-2" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="3" source="Intercepción-0-0" target="Intercepción-1-3" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="4" source="Intercepción-0-0" target="Intercepción-1-4" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="5" source="Intercepción-0-0" target="Intercepción-1-5" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="6" source="Intercepción-0-0" target="Intercepción-1-6" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="7" source="Intercepción-1-0" target="Intercepción-2-0" weight="16">
+        <attvalues>
+          <attvalue for="signed" value="-16" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="8" source="Intercepción-1-1" target="Intercepción-2-0" weight="32">
+        <attvalues>
+          <attvalue for="signed" value="32" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="9" source="Intercepción-1-2" target="Intercepción-2-0" weight="32">
+        <attvalues>
+          <attvalue for="signed" value="-32" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="10" source="Intercepción-1-3" target="Intercepción-2-0" weight="32">
+        <attvalues>
+          <attvalue for="signed" value="32" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="11" source="Intercepción-1-4" target="Intercepción-2-0" weight="32">
+        <attvalues>
+          <attvalue for="signed" value="-32" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="12" source="Intercepción-1-5" target="Intercepción-2-0" weight="32">
+        <attvalues>
+          <attvalue for="signed" value="32" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="13" source="Intercepción-1-6" target="Intercepción-2-0" weight="32">
+        <attvalues>
+          <attvalue for="signed" value="-32" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="14" source="Acciones-0-0" target="Acciones-1-0" weight="120">
+        <attvalues>
+          <attvalue for="signed" value="-120" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="15" source="Acciones-0-1" target="Acciones-1-0" weight="54">
+        <attvalues>
+          <attvalue for="signed" value="54" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="16" source="Acciones-0-2" target="Acciones-1-0" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="-1" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="17" source="Acciones-0-3" target="Acciones-1-0" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="18" source="Acciones-0-5" target="Acciones-1-0" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="19" source="Acciones-0-0" target="Acciones-1-1" weight="82">
+        <attvalues>
+          <attvalue for="signed" value="82" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="20" source="Acciones-0-1" target="Acciones-1-1" weight="46">
+        <attvalues>
+          <attvalue for="signed" value="-46" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="21" source="Acciones-0-2" target="Acciones-1-1" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="22" source="Acciones-0-5" target="Acciones-1-1" weight="2">
+        <attvalues>
+          <attvalue for="signed" value="2" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="23" source="Acciones-0-0" target="Acciones-1-2" weight="65">
+        <attvalues>
+          <attvalue for="signed" value="65" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="24" source="Acciones-0-1" target="Acciones-1-2" weight="37">
+        <attvalues>
+          <attvalue for="signed" value="-37" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="25" source="Acciones-0-5" target="Acciones-1-2" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="26" source="Acciones-0-0" target="Acciones-1-3" weight="88">
+        <attvalues>
+          <attvalue for="signed" value="88" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="27" source="Acciones-0-1" target="Acciones-1-3" weight="67">
+        <attvalues>
+          <attvalue for="signed" value="67" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="28" source="Acciones-0-2" target="Acciones-1-3" weight="7">
+        <attvalues>
+          <attvalue for="signed" value="7" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="29" source="Acciones-0-3" target="Acciones-1-3" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="-1" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="30" source="Acciones-0-4" target="Acciones-1-3" weight="4">
+        <attvalues>
+          <attvalue for="signed" value="4" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="31" source="Acciones-0-5" target="Acciones-1-3" weight="5">
+        <attvalues>
+          <attvalue for="signed" value="5" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="32" source="Acciones-0-0" target="Acciones-1-4" weight="47">
+        <attvalues>
+          <attvalue for="signed" value="-47" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="33" source="Acciones-0-1" target="Acciones-1-4" weight="79">
+        <attvalues>
+          <attvalue for="signed" value="-79" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="34" source="Acciones-0-2" target="Acciones-1-4" weight="5">
+        <attvalues>
+          <attvalue for="signed" value="-5" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="35" source="Acciones-0-3" target="Acciones-1-4" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="36" source="Acciones-0-4" target="Acciones-1-4" weight="5">
+        <attvalues>
+          <attvalue for="signed" value="-5" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="37" source="Acciones-0-5" target="Acciones-1-4" weight="5">
+        <attvalues>
+          <attvalue for="signed" value="5" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="38" source="Acciones-0-0" target="Acciones-1-5" weight="37">
+        <attvalues>
+          <attvalue for="signed" value="37" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="39" source="Acciones-0-1" target="Acciones-1-5" weight="24">
+        <attvalues>
+          <attvalue for="signed" value="-24" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="40" source="Acciones-0-2" target="Acciones-1-5" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="41" source="Acciones-0-5" target="Acciones-1-5" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="42" source="Acciones-0-0" target="Acciones-1-6" weight="2">
+        <attvalues>
+          <attvalue for="signed" value="-2" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="43" source="Acciones-0-2" target="Acciones-1-6" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="-1" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="44" source="Acciones-0-4" target="Acciones-1-6" weight="3">
+        <attvalues>
+          <attvalue for="signed" value="3" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="45" source="Acciones-0-5" target="Acciones-1-6" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="-1" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="46" source="Acciones-0-0" target="Acciones-1-7" weight="14">
+        <attvalues>
+          <attvalue for="signed" value="14" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="47" source="Acciones-0-1" target="Acciones-1-7" weight="8">
+        <attvalues>
+          <attvalue for="signed" value="-8" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="48" source="Acciones-0-2" target="Acciones-1-7" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="-1" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="49" source="Acciones-0-3" target="Acciones-1-7" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="-1" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="50" source="Acciones-0-4" target="Acciones-1-7" weight="1">
+        <attvalues>
+          <attvalue for="signed" value="1" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="51" source="Acciones-0-5" target="Acciones-1-7" weight="4">
+        <attvalues>
+          <attvalue for="signed" value="-4" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="52" source="Acciones-1-0" target="Acciones-2-0" weight="118">
+        <attvalues>
+          <attvalue for="signed" value="118" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="53" source="Acciones-1-1" target="Acciones-2-0" weight="47">
+        <attvalues>
+          <attvalue for="signed" value="-47" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="54" source="Acciones-1-2" target="Acciones-2-0" weight="35">
+        <attvalues>
+          <attvalue for="signed" value="-35" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="55" source="Acciones-1-3" target="Acciones-2-0" weight="120">
+        <attvalues>
+          <attvalue for="signed" value="-120" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="56" source="Acciones-1-4" target="Acciones-2-0" weight="41">
+        <attvalues>
+          <attvalue for="signed" value="41" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="57" source="Acciones-1-5" target="Acciones-2-0" weight="17">
+        <attvalues>
+          <attvalue for="signed" value="-17" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="58" source="Acciones-1-6" target="Acciones-2-0" weight="2">
+        <attvalues>
+          <attvalue for="signed" value="2" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="59" source="Acciones-1-7" target="Acciones-2-0" weight="10">
+        <attvalues>
+          <attvalue for="signed" value="-10" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="60" source="Acciones-1-0" target="Acciones-2-1" weight="38">
+        <attvalues>
+          <attvalue for="signed" value="-38" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="61" source="Acciones-1-1" target="Acciones-2-1" weight="39">
+        <attvalues>
+          <attvalue for="signed" value="-39" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="62" source="Acciones-1-2" target="Acciones-2-1" weight="29">
+        <attvalues>
+          <attvalue for="signed" value="-29" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="63" source="Acciones-1-3" target="Acciones-2-1" weight="76">
+        <attvalues>
+          <attvalue for="signed" value="76" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="64" source="Acciones-1-4" target="Acciones-2-1" weight="79">
+        <attvalues>
+          <attvalue for="signed" value="79" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="65" source="Acciones-1-5" target="Acciones-2-1" weight="15">
+        <attvalues>
+          <attvalue for="signed" value="-15" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="66" source="Acciones-1-7" target="Acciones-2-1" weight="16">
+        <attvalues>
+          <attvalue for="signed" value="-16" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="67" source="Acciones-1-0" target="Acciones-2-2" weight="74">
+        <attvalues>
+          <attvalue for="signed" value="-74" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="68" source="Acciones-1-1" target="Acciones-2-2" weight="81">
+        <attvalues>
+          <attvalue for="signed" value="81" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="69" source="Acciones-1-2" target="Acciones-2-2" weight="66">
+        <attvalues>
+          <attvalue for="signed" value="66" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="70" source="Acciones-1-3" target="Acciones-2-2" weight="60">
+        <attvalues>
+          <attvalue for="signed" value="60" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="71" source="Acciones-1-4" target="Acciones-2-2" weight="108">
+        <attvalues>
+          <attvalue for="signed" value="-108" />
+        </attvalues>
+        <viz:color r="221" g="119" b="64" a="0.65" />
+      </edge>
+      <edge id="72" source="Acciones-1-5" target="Acciones-2-2" weight="44">
+        <attvalues>
+          <attvalue for="signed" value="44" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="73" source="Acciones-1-6" target="Acciones-2-2" weight="4">
+        <attvalues>
+          <attvalue for="signed" value="4" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+      <edge id="74" source="Acciones-1-7" target="Acciones-2-2" weight="10">
+        <attvalues>
+          <attvalue for="signed" value="10" />
+        </attvalues>
+        <viz:color r="46" g="168" b="148" a="0.65" />
+      </edge>
+    </edges>
+  </graph>
+</gexf>

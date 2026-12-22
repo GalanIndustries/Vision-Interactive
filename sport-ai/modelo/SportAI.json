@@ -1,0 +1,41 @@
+{
+  "nombre": "Sport AI",
+  "proyecto": "Line OS / Galan Industries",
+  "revision": "88396e03407f721673d87d8b22884e078d2f202c",
+  "llegada": {
+    "capas": [1,7,1],
+    "y_min": 55, "y_max": 151, "pasos_max": 68,
+    "entrada": "y - y_min + vy * pasos",
+    "w1_implicito": [1, 1, 1, 1, 1, 1, 1],
+    "b1": [256, 192, 96, 0, -96, -192, -288],
+    "W2": [[-16, 32, -32, 32, -32, 32, -32]],
+    "b2": [1024], "escala": 16,
+    "salida": "y_min + clamp(floor((b2 + W2 * ReLU(entrada + b1) + 8) / 16), 0, 96)"
+  },
+  "acciones": {
+    "capas": [6,8,3],
+    "orden_entradas": ["clamp(llegada-paleta_ia,-64,64)", "llegada-103", "media_humano-103", "clamp(2*pasos-68,-64,64)", "16*vy", "rapidez_ia==3 ? 32 : -32"],
+    "W1": [
+      [-120, 54, -1, 1, 0, 1],
+      [82, -46, 1, 0, 0, 2],
+      [65, -37, 0, 0, 0, 1],
+      [88, 67, 7, -1, 4, 5],
+      [-47, -79, -5, 1, -5, 5],
+      [37, -24, 1, 0, 0, 1],
+      [-2, 0, -1, 0, 3, -1],
+      [14, -8, -1, -1, 1, -4]
+    ],
+    "b1": [2544, 2075, 1651, 2634, 2785, 1038, -219, 558],
+    "divisor": 128,
+    "W2": [
+      [118, -47, -35, -120, 41, -17, 2, -10],
+      [-38, -39, -29, 76, 79, -15, 0, -16],
+      [-74, 81, 66, 60, -108, 44, 4, 10]
+    ],
+    "b2": [279, -292, 13],
+    "puntuaciones": "b2 + W2 * floor(ReLU(b1 + W1 * x) / divisor)",
+    "orden_salidas": ["subir", "quieto", "bajar"],
+    "codigos": [-1, 0, 1], "prioridad_empate": [0, -1, 1],
+    "tipo_pesos": "int8", "tipo_sesgos": "int16", "tipo_acumulador": "int32"
+  }
+}
